@@ -1,0 +1,81 @@
+[
+    {
+        "id_pengguna": "USR001",
+        "nama": "Admin HRD",
+        "username": "admin",
+        "password": "pbkdf2_sha256$200000$e2a3f7d29144923b951e687ccecb0004$13e156464e22bbce246ab00bfa1936e019bbbd0a7421d49232c744e2fa08e56d",
+        "role": "Admin HRD",
+        "email": "admin.hrd@perusahaan.com",
+        "no_telepon": "081234567890",
+        "status_aktif": true,
+        "divisi": "Human Resource",
+        "hak_akses": [
+            "kelola_karyawan",
+            "kelola_absensi",
+            "kelola_lembur",
+            "kelola_payroll",
+            "lihat_laporan"
+        ]
+    },
+    {
+        "id_pengguna": "USR002",
+        "nama": "Budi Santoso",
+        "username": "manajer",
+        "password": "pbkdf2_sha256$200000$4c5a8c48c430e7384c800e16f03d4a87$38c7c30922f7c51b125b91c39e75df7ae8d810efebca27b1f3b5c070356a480c",
+        "role": "Manajer",
+        "email": "budi.santoso@perusahaan.com",
+        "no_telepon": "081234567891",
+        "status_aktif": true,
+        "departemen": "Operasional",
+        "hak_akses": [
+            "lihat_data_karyawan",
+            "lihat_laporan_absensi",
+            "lihat_laporan_lembur",
+            "lihat_laporan_payroll",
+            "lihat_statistik_hrd"
+        ]
+    },
+    {
+        "id_pengguna": "USR004",
+        "nama": "Rizky Pratama",
+        "username": "rizky",
+        "password": "pbkdf2_sha256$200000$3113b63575f6a010ee1d4e86910fe26b$ebb9809156fcd0024d4959caa836aa5e552a4320bcee9da7a9f3829257a6e962",
+        "role": "Karyawan",
+        "email": "rizky.pratama@perusahaan.com",
+        "no_telepon": "081234567893",
+        "status_aktif": true
+    },
+    {
+        "id_pengguna": "USR005",
+        "nama": "Dewi Lestari",
+        "username": "dewi",
+        "password": "pbkdf2_sha256$200000$0510ca616424594aeef331650e3152bb$5ff7d6f3722f47d3da59853c6043afd9624bb99a8788c1d6beec384edda8d52c",
+        "role": "Karyawan",
+        "email": "dewi.lestari@perusahaan.com",
+        "no_telepon": "081234567894",
+        "status_aktif": true
+    },
+    {
+        "id_pengguna": "USR260509120837926F",
+        "nama": "Dian Fajar",
+        "username": "Fajar",
+        "password": "pbkdf2_sha256$200000$d0d7dc0143dfb7560d5520988efaa014$09b00f8c6c46f4bea08afab7310b99f5a0bffbf37dcc928ae840b4185132206b",
+        "role": "Karyawan",
+        "email": "dianfajar@gmail.com",
+        "no_telepon": "081263502482",
+        "status_aktif": true,
+        "id_karyawan": "KRY260509120837F7E0",
+        "jabatan": "Staff Keuangan",
+        "departemen": "Finance",
+        "gaji_pokok": 4000000.0,
+        "jenis_karyawan": "Tetap",
+        "alamat": "Jl. Garuda Sakti",
+        "tanggal_masuk": "9 Mei 2026",
+        "tunjangan_jabatan": 500000.0,
+        "tunjangan_transport": 100000.0,
+        "tunjangan_makan": 20000.0,
+        "bonus_kinerja": 0.0,
+        "potongan_bpjs": 20000.0,
+        "total_gaji": 4600000.0
+    }
+]

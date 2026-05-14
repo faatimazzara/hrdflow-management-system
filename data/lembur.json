@@ -1,0 +1,57 @@
+[
+    {
+        "id_lembur": "LBR001",
+        "id_karyawan": "KRY001",
+        "tanggal": "2026-05-03",
+        "jumlah_jam": 2.0,
+        "tarif_per_jam": 50000.0,
+        "status": "Disetujui",
+        "alasan_lembur": "Menyelesaikan rekap data karyawan bulanan",
+        "keterangan": "Lembur disetujui oleh Admin HRD",
+        "uang_lembur": 100000.0
+    },
+    {
+        "id_lembur": "LBR002",
+        "id_karyawan": "KRY002",
+        "tanggal": "2026-05-04",
+        "jumlah_jam": 3.0,
+        "tarif_per_jam": 45000.0,
+        "status": "Disetujui",
+        "alasan_lembur": "Menyelesaikan perbaikan sistem internal",
+        "keterangan": "Lembur disetujui oleh Admin HRD",
+        "uang_lembur": 135000.0
+    },
+    {
+        "id_lembur": "LBR003",
+        "id_karyawan": "KRY003",
+        "tanggal": "2026-05-05",
+        "jumlah_jam": 1.5,
+        "tarif_per_jam": 25000.0,
+        "status": "Diajukan",
+        "alasan_lembur": "Membantu input data arsip karyawan",
+        "keterangan": "Menunggu persetujuan",
+        "uang_lembur": 0.0
+    },
+    {
+        "id_lembur": "LBR004",
+        "id_karyawan": "KRY002",
+        "tanggal": "2026-05-06",
+        "jumlah_jam": 2.0,
+        "tarif_per_jam": 45000.0,
+        "status": "Ditolak",
+        "alasan_lembur": "Melanjutkan dokumentasi sistem",
+        "keterangan": "Lembur ditolak karena tidak mendesak",
+        "uang_lembur": 0.0
+    },
+    {
+        "id_lembur": "LBR260509123801EA95",
+        "id_karyawan": "KRY260509120837F7E0",
+        "tanggal": "10 Mei 2026",
+        "jumlah_jam": 5.0,
+        "tarif_per_jam": 50000.0,
+        "status": "Disetujui",
+        "alasan_lembur": "Deadline",
+        "keterangan": "Disetujui",
+        "uang_lembur": 250000.0
+    }
+]
